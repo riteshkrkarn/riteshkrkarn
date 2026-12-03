@@ -22,10 +22,9 @@ I build AI agents, backend systems, and the search and retrieval that power them
 **Frontend:** TypeScript, React, Next.js
 **Infra:** AWS, Docker, GitHub Actions, Vercel
 
-## Stats
+## Recent work
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=riteshkrkarn&show_icons=true&theme=tokyonight)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=riteshkrkarn&layout=compact&theme=tokyonight)
+Check my [pinned repos](https://github.com/riteshkrkarn?tab=repositories) and contribution graph above for what I've been building lately.
 
 ## Get in touch
 
